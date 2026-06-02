@@ -1,0 +1,7 @@
+services:
+  udf-server:
+    build: .
+    container_name: starrocks-udf-server
+    ports:
+      - "8088:80"
+    restart: unless-stopped
